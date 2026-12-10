@@ -1,0 +1,9 @@
+{
+  "name": "task-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Task - A structured micro-task marketplace connecting students with real work opportunities.",
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}
